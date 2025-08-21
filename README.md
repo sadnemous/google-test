@@ -412,7 +412,7 @@ make coverage               # Build with coverage support
 # 📊 Generate coverage reports
 make gcov-report           # Text-based coverage report
 make lcov-report           # HTML coverage report (coverage_html/)
-make full-report           # Complete workflow: test + both coverage reports
+make full-report           # Complete workflow: test + both coverage reports - check this https://youtu.be/Z4gzLPa6Y74
 
 # 🧹 Clean up
 make clean                 # Remove build files
