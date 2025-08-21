@@ -40,8 +40,8 @@ make && make sample && make run
 # Run unit tests (9 tests, 100% coverage)
 cd unit_tests && make test
 
-# Generate coverage report
-make coverage && ./test_runner && make gcov-report
+# Generate coverage report (one command does it all!)
+make full-report
 ```
 
 **Expected Output:**
@@ -412,6 +412,7 @@ make coverage               # Build with coverage support
 # 📊 Generate coverage reports
 make gcov-report           # Text-based coverage report
 make lcov-report           # HTML coverage report (coverage_html/)
+make full-report           # Complete workflow: test + both coverage reports
 
 # 🧹 Clean up
 make clean                 # Remove build files
