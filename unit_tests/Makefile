@@ -60,9 +60,9 @@ gcov-report: coverage test
 lcov-report: coverage test
 	@echo "Generating lcov HTML coverage report..."
 	# Create coverage data file
-	lcov --capture --directory . --output-file coverage.info
-	# Filter out system headers and test files
-	lcov --remove coverage.info '/usr/*' '*gtest*' '*test*' --output-file coverage_filtered.info
+	lcov --capture --directory . --output-file coverage.info --ignore-errors mismatch
+	# Filter out system headers (keep our source files)
+	lcov --remove coverage.info '/usr/*' --output-file coverage_filtered.info --ignore-errors unused
 	# Generate HTML report
 	genhtml coverage_filtered.info --output-directory coverage_html
 	@echo "HTML coverage report generated in coverage_html/"
@@ -95,6 +95,15 @@ clean:
 test-verbose: $(TARGET)
 	./$(TARGET) --gtest_output=xml:test_results.xml
 
+# Complete test and coverage workflow
+full-report: clean coverage test gcov-report lcov-report
+	@echo ""
+	@echo "🎉 Complete test and coverage analysis finished!"
+	@echo "📊 Coverage Summary:"
+	@grep "Lines executed" *.gcov | head -1 || echo "Coverage data generated"
+	@echo "📁 HTML Report: Open coverage_html/index.html in your browser"
+	@echo ""
+
 # Show help
 help:
 	@echo "Available targets:"
@@ -103,10 +112,11 @@ help:
 	@echo "  coverage         - Build with coverage support"
 	@echo "  gcov-report      - Generate gcov coverage report"
 	@echo "  lcov-report      - Generate HTML coverage report"
+	@echo "  full-report      - Complete test + coverage workflow"
 	@echo "  install-gtest    - Install Google Test framework"
 	@echo "  install-coverage-tools - Install gcov and lcov"
 	@echo "  test-verbose     - Run tests with XML output"
 	@echo "  clean            - Clean build artifacts"
 	@echo "  help             - Show this help message"
 
-.PHONY: all test coverage gcov-report lcov-report install-gtest install-coverage-tools clean test-verbose help
+.PHONY: all test coverage gcov-report lcov-report full-report install-gtest install-coverage-tools clean test-verbose help
