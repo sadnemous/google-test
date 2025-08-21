@@ -1,6 +1,6 @@
 # 🧪 Complete Unit Testing Tutorial for C Developers
 
-[![CI](https://github.com/yourusername/csv-processor-tutorial/actions/workflows/ci.yml/badge.svg)](https://github.com/yourusername/csv-processor-tutorial/actions/workflows/ci.yml)
+[![CI](https://github.com/sadnemous/google-test/actions/workflows/ci.yml/badge.svg)](https://github.com/sadnemous/google-test/actions/workflows/ci.yml)
 [![Coverage](https://img.shields.io/badge/coverage-100%25-brightgreen)]()
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
@@ -31,7 +31,7 @@ gcc --version && cmake --version
 
 ### Clone and Run
 ```bash
-git clone https://github.com/yourusername/csv-processor-tutorial.git
+git clone https://github.com/sadnemous/google-test.git
 cd csv-processor-tutorial
 
 # Build and run main program

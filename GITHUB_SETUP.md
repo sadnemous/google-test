@@ -32,11 +32,11 @@ gh auth login
 gh repo create csv-processor-tutorial \
   --public \
   --description "Complete unit testing tutorial for C developers using Google Test - 9 tests, 100% coverage" \
-  --homepage "https://yourusername.github.io/csv-processor-tutorial"
+  --homepage "https://sadnemous.github.io/csv-processor-tutorial"
 
 # Set upstream and push
 git branch -M main
-git remote add origin https://github.com/yourusername/csv-processor-tutorial.git
+git remote add origin https://github.com/sadnemous/google-test.git
 ```
 
 ### Option 2: Using GitHub Web Interface
@@ -320,10 +320,10 @@ cat > index.html << 'EOF'
 <head>
     <meta charset="utf-8">
     <title>CSV Processor Tutorial</title>
-    <meta http-equiv="refresh" content="0; url=https://github.com/yourusername/csv-processor-tutorial#readme">
+    <meta http-equiv="refresh" content="0; url=https://github.com/sadnemous/google-test#readme">
 </head>
 <body>
-    <p>Redirecting to <a href="https://github.com/yourusername/csv-processor-tutorial#readme">tutorial</a>...</p>
+    <p>Redirecting to <a href="https://github.com/sadnemous/google-test#readme">tutorial</a>...</p>
 </body>
 </html>
 EOF
@@ -332,12 +332,12 @@ EOF
 ### Add Badges to README
 Add these badges at the top of your README.md:
 ```markdown
-[![CI](https://github.com/yourusername/csv-processor-tutorial/actions/workflows/ci.yml/badge.svg)](https://github.com/yourusername/csv-processor-tutorial/actions/workflows/ci.yml)
+[![CI](https://github.com/sadnemous/google-test/actions/workflows/ci.yml/badge.svg)](https://github.com/sadnemous/google-test/actions/workflows/ci.yml)
 [![Coverage](https://img.shields.io/badge/coverage-100%25-brightgreen)]()
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![GitHub stars](https://img.shields.io/github/stars/yourusername/csv-processor-tutorial.svg)](https://github.com/yourusername/csv-processor-tutorial/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/yourusername/csv-processor-tutorial.svg)](https://github.com/yourusername/csv-processor-tutorial/network)
-[![GitHub issues](https://img.shields.io/github/issues/yourusername/csv-processor-tutorial.svg)](https://github.com/yourusername/csv-processor-tutorial/issues)
+[![GitHub stars](https://img.shields.io/github/stars/sadnemous/google-test.svg)](https://github.com/sadnemous/google-test/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/sadnemous/google-test.svg)](https://github.com/sadnemous/google-test/network)
+[![GitHub issues](https://img.shields.io/github/issues/sadnemous/google-test.svg)](https://github.com/sadnemous/google-test/issues)
 ```
 
 ## 👥 Community Features
