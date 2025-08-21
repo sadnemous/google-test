@@ -324,7 +324,7 @@ rm test test.cpp
 gcov --version && lcov --version
 
 # 4. Test the tutorial
-git clone https://github.com/yourusername/csv-processor-tutorial.git
+git clone https://github.com/google-test.git
 cd csv-processor-tutorial
 make && make sample && make run
 cd unit_tests && make test
